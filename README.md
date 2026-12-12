@@ -22,7 +22,7 @@ Die Regel Capricorn lässt jede Antwort der KI mit dem Präfix „🐐 “ begin
 | `skill-capability-tree` | 0.2.1 | `depends` |
 | `skill-cleanup` | 0.2.1 | `depends` |
 | `knowledge-capricorn` | 0.2.1 | `depends` |
-| `mod-aibos-cockpit` | 0.1.1 | `depends`; bei Claude Code angemeldet erst mit `aibos --mod install mod-aibos-cockpit` |
+| `mod-aibos-cockpit` | 0.2.0 | `depends`; bei Claude Code angemeldet erst mit `aibos --mod install mod-aibos-cockpit` |
 | `app-calcador` | 0.1.0 | `depends` |
 | `skill-5-8-zusammenfassung`, `skill-memo` | nach dem Resolver | Abhängigkeit der Video-Analyse |
 | `worker-yt-dlp`, `worker-deno` | nach dem Resolver | Arbeitspferde der Video-Analyse |
