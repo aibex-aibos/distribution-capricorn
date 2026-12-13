@@ -1,15 +1,15 @@
 name: distribution-capricorn
-version: 0.15.0-rc2
+version: 0.15.0-rc3
 type: distribution
-description: "Capricorn — AIBOS mit Video-Analyse, Bilderstellung, Schautafel, Blog als PDF, Capability-Tree, Abschluss mit /cleanup, den Assistentinnen Anja, Sandra und Claudia und der Regel Capricorn"
+description: "Capricorn — AIBOS mit Video-Analyse, Bilderstellung, Schautafel, Blog als PDF, Capability-Tree, Taschenrechner Calcador, Seitenleiste Cockpit, Abschluss mit /cleanup, den Assistentinnen Anja, Sandra und Claudia und der Regel Capricorn"
 license: Apache-2.0
 requires:
   aibos: ">=0.9,<1.0"
-kernel: "==0.9.0-rc3"
+kernel: "==0.9.0"
 depends:
   skill-video-analyse: "==0.4.1"
-  assistant-anja: "==0.10.0-rc7"
-  knowledge-guided-dialog: "==0.5.0-rc2"
+  assistant-anja: "==0.10.0"
+  knowledge-guided-dialog: "==0.5.0"
   assistant-sandra: "==0.3.1"
   assistant-claudia: "==0.3.1"
   skill-image-generation: "==0.2.1"
