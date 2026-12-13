@@ -1,5 +1,5 @@
 name: distribution-capricorn
-version: 0.15.0-rc3
+version: 0.15.0
 type: distribution
 description: "Capricorn — AIBOS mit Video-Analyse, Bilderstellung, Schautafel, Blog als PDF, Capability-Tree, Taschenrechner Calcador, Seitenleiste Cockpit, Abschluss mit /cleanup, den Assistentinnen Anja, Sandra und Claudia und der Regel Capricorn"
 license: Apache-2.0
